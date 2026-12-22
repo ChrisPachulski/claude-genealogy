@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "washington-public-example",
+    "name": "George and Martha Washington",
+    "description": "A small public historical example for validator and publisher regression tests."
+  },
+  "people": [
+    {
+      "id": "person-george-washington",
+      "name": "George Washington",
+      "confidence": "secondary",
+      "citations": [
+        "source-nps-george"
+      ],
+      "privacy": "public",
+      "birth": {
+        "date": "1732-02-22",
+        "place": "Popes Creek, Virginia",
+        "confidence": "secondary",
+        "citations": [
+          "source-nps-george",
+          "source-loc-colonial"
+        ]
+      },
+      "death": {
+        "date": "1799-12-14",
+        "confidence": "secondary",
+        "citations": [
+          "source-nps-george"
+        ]
+      }
+    },
+    {
+      "id": "person-martha-washington",
+      "name": "Martha Washington",
+      "confidence": "secondary",
+      "citations": [
+        "source-nps-martha"
+      ],
+      "privacy": "public",
+      "birth": {
+        "date": "1731-06-02",
+        "place": "New Kent County, Virginia",
+        "confidence": "secondary",
+        "citations": [
+          "source-nps-martha"
+        ]
+      },
+      "death": {
+        "date": "1802-05-22",
+        "place": "Mount Vernon, Virginia",
+        "confidence": "secondary",
+        "citations": [
+          "source-nps-martha"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship-george-martha-spouse",
+      "from": "person-george-washington",
+      "to": "person-martha-washington",
+      "type": "spouse",
+      "confidence": "secondary",
+      "citations": [
+        "source-nps-martha",
+        "source-loc-colonial"
+      ]
+    }
+  ],
+  "walls": [],
+  "stories": {},
+  "photos": {},
+  "sources": [
+    {
+      "id": "source-nps-george",
+      "title": "George Washington",
+      "citation": "National Park Service, George Washington Birthplace National Monument, “George Washington,” accessed July 18, 2026.",
+      "layer": "derivative",
+      "supports_people": [
+        "person-george-washington"
+      ],
+      "url": "https://www.nps.gov/gewa/learn/historyculture/george-washington.htm",
+      "repository": "National Park Service",
+      "accessed": "2026-07-18"
+    },
+    {
+      "id": "source-nps-martha",
+      "title": "Martha Washington",
+      "citation": "National Park Service, “Martha Washington,” accessed July 18, 2026.",
+      "layer": "derivative",
+      "supports_people": [
+        "person-martha-washington"
+      ],
+      "url": "https://www.nps.gov/people/martha-washington.htm",
+      "repository": "National Park Service",
+      "accessed": "2026-07-18"
+    },
+    {
+      "id": "source-loc-colonial",
+      "title": "The Colonial Period",
+      "citation": "Library of Congress, George Washington Papers, “The Colonial Period,” accessed July 18, 2026.",
+      "layer": "derivative",
+      "supports_people": [
+        "person-george-washington"
+      ],
+      "url": "https://www.loc.gov/collections/george-washington-papers/articles-and-essays/timeline/the-colonial-period/",
+      "repository": "Library of Congress",
+      "accessed": "2026-07-18"
+    }
+  ]
+}

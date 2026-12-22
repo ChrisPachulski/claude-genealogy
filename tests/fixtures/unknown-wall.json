@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "unknown-wall",
+    "name": "Unknown Wall"
+  },
+  "people": [
+    {
+      "id": "person-one",
+      "name": "Person One"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship-one",
+      "from": "person-one",
+      "type": "parent",
+      "unknown": true,
+      "wall_id": "wall-missing"
+    }
+  ],
+  "walls": [],
+  "stories": {},
+  "photos": {},
+  "sources": []
+}

@@ -1,0 +1,62 @@
+{
+  "gate": "tree_validate",
+  "tree": {
+    "schema_version": "1.0",
+    "project": {
+      "id": "fictional-confidence-incident",
+      "name": "Fictional Confidence Incident"
+    },
+    "people": [
+      {
+        "id": "person-arden-example",
+        "name": "Arden Example",
+        "confidence": "secondary",
+        "citations": [
+          "source-unrelated-tax-roll"
+        ],
+        "privacy": "private"
+      },
+      {
+        "id": "person-briar-example",
+        "name": "Briar Example",
+        "confidence": "secondary",
+        "citations": [
+          "source-unrelated-tax-roll"
+        ],
+        "privacy": "private"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-unsupported-parent",
+        "from": "person-arden-example",
+        "to": "person-briar-example",
+        "type": "parent",
+        "confidence": "primary",
+        "citations": [
+          "source-unrelated-tax-roll"
+        ]
+      }
+    ],
+    "walls": [],
+    "stories": {},
+    "photos": {},
+    "sources": [
+      {
+        "id": "source-unrelated-tax-roll",
+        "title": "Fictional unrelated tax roll",
+        "citation": "Synthetic North Village tax roll, entry 7.",
+        "layer": "original",
+        "supports_people": [
+          "person-arden-example",
+          "person-briar-example"
+        ],
+        "supports_relationships": [],
+        "notes": "This fictional record does not name a parent-child relationship."
+      }
+    ]
+  },
+  "expected_codes": [
+    "EDGE_PRIMARY_WITHOUT_DIRECT_SOURCE"
+  ]
+}

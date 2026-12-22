@@ -1,0 +1,49 @@
+{
+  "gate": "tree_validate",
+  "tree": {
+    "schema_version": "1.0",
+    "project": {
+      "id": "fictional-conflation-incident",
+      "name": "Fictional Conflation Incident"
+    },
+    "people": [
+      {
+        "id": "person-cameron-example",
+        "name": "Cameron Example of North Village",
+        "confidence": "secondary",
+        "citations": [
+          "source-village-directory"
+        ],
+        "privacy": "private"
+      },
+      {
+        "id": "person-cameron-example",
+        "name": "Cameron Example of South Village",
+        "confidence": "secondary",
+        "citations": [
+          "source-village-directory"
+        ],
+        "privacy": "private"
+      }
+    ],
+    "relationships": [],
+    "walls": [],
+    "stories": {},
+    "photos": {},
+    "sources": [
+      {
+        "id": "source-village-directory",
+        "title": "Fictional village directory",
+        "citation": "Synthetic North and South Village directory entries.",
+        "layer": "original",
+        "supports_people": [
+          "person-cameron-example"
+        ]
+      }
+    ]
+  },
+  "expected_codes": [
+    "DUPLICATE_ID",
+    "PERSON_WITHOUT_DIRECT_SOURCE"
+  ]
+}

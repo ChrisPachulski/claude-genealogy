@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "genealogy",
+  "displayName": "Genealogy",
+  "version": "0.5.0",
+  "description": "Evidence-first genealogy research workflows with conservative privacy and publication boundaries.",
+  "author": {
+    "name": "ChrisPachulski",
+    "url": "https://github.com/ChrisPachulski"
+  },
+  "homepage": "https://github.com/ChrisPachulski/claude-genealogy#readme",
+  "repository": "https://github.com/ChrisPachulski/claude-genealogy",
+  "license": "Apache-2.0",
+  "keywords": [
+    "genealogy",
+    "family-history",
+    "ancestry",
+    "research",
+    "evidence"
+  ]
+}

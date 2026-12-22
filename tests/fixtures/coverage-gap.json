@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "coverage-gap-example",
+    "name": "Coverage Gap Example"
+  },
+  "people": [
+    {
+      "id": "person-one",
+      "name": "Person One",
+      "confidence": "secondary",
+      "citations": [
+        "source-coverage"
+      ],
+      "privacy": "private"
+    },
+    {
+      "id": "person-two",
+      "name": "Person Two",
+      "confidence": "secondary",
+      "citations": [
+        "source-coverage"
+      ],
+      "privacy": "private"
+    },
+    {
+      "id": "person-three",
+      "name": "Person Three",
+      "confidence": "secondary",
+      "citations": [
+        "source-coverage"
+      ],
+      "privacy": "private"
+    }
+  ],
+  "relationships": [],
+  "walls": [],
+  "stories": {
+    "person-one": [
+      {
+        "id": "story-one",
+        "title": "Story One",
+        "text": "A synthetic story.",
+        "citations": []
+      }
+    ],
+    "person-ghost-story": []
+  },
+  "photos": {
+    "person-two": [
+      {
+        "id": "photo-two",
+        "path": "img/two.png",
+        "alt": "Synthetic placeholder",
+        "citations": []
+      }
+    ],
+    "person-ghost-photo": []
+  },
+  "sources": [
+    {
+      "id": "source-coverage",
+      "title": "Synthetic coverage register",
+      "citation": "Synthetic coverage fixture identity register.",
+      "layer": "derivative",
+      "supports_people": [
+        "person-one",
+        "person-two",
+        "person-three"
+      ]
+    }
+  ]
+}

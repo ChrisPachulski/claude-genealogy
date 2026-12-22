@@ -1,0 +1,45 @@
+0 HEAD
+1 GEDC
+2 VERS 7.0
+1 SCHMA
+2 TAG _HOBBY https://example.invalid/hobby
+0 @A1@ INDI
+1 NAME Lin /Osprey/
+2 TRAN 林 /Osprey/
+3 LANG zh
+1 BIRT
+2 DATE 30 JAN 1649
+3 PHRASE 30 January 1648/49
+1 NO DEAT
+1 SNOTE @T1@
+1 FAMC @B1@
+2 PEDI OTHER
+3 PHRASE raised by an aunt
+1 ADOP
+2 DATE 1655
+2 FAMC @B2@
+3 ADOP WIFE
+1 _HOBBY kites
+0 @A2@ INDI
+1 NAME Mei /Osprey/
+1 DEAT
+2 DATE
+3 PHRASE before the harvest
+1 NOTE @@home she was called Mei
+2 CONT write to mei@example.invalid
+0 @A3@ INDI
+1 NAME Jon /Teal/
+0 @A4@ INDI
+1 NAME Ida /Teal/
+1 BURI
+2 PLAC Testford
+0 @B1@ FAM
+1 HUSB @VOID@
+1 WIFE @A2@
+1 CHIL @A1@
+0 @B2@ FAM
+1 HUSB @A3@
+1 WIFE @A4@
+1 NO MARR
+0 @T1@ SNOTE A shared note about Lin.
+0 TRLR

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Private family page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<style>
+  *{box-sizing:border-box; margin:0}
+  html,body{height:100%}
+  body{display:grid; place-items:center; padding:24px; background:oklch(0.975 0.008 160); color:oklch(0.19 0.03 160);
+    font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{width:min(380px,100%); padding:28px; background:#fff; border:1px solid oklch(0.86 0.018 160); border-radius:6px}
+  h1{font:600 26px/1.2 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+  p{margin-top:8px; color:oklch(0.40 0.035 160)}
+  #status:empty{display:none}
+  #status.problem{color:oklch(0.47 0.17 25)}
+  button{width:100%; margin-top:20px; padding:12px; border:0; border-radius:4px; background:oklch(0.43 0.12 160); color:#fff;
+    font:600 16px/1 inherit; font-family:inherit; cursor:pointer}
+  button:hover{background:oklch(0.36 0.11 160)}
+  button:focus-visible{outline:3px solid oklch(0.52 0.14 255); outline-offset:3px}
+  [hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>Private family page</h1>
+  <p>For invited family only.</p>
+  <p id="status" role="status"></p>
+  <button id="signin" type="button" hidden>Sign in</button>
+  <button id="signout" type="button" hidden>Sign out</button>
+  <p id="hint" hidden>New here? Look for an invitation email from Netlify.</p>
+</main>
+<script src="/netlify-identity-widget.js"></script>
+<script>
+// The family page is written into this same document, so nothing here may take a name it uses.
+(() => {
+"use strict";
+const identity = window.netlifyIdentity;
+const element = (id) => document.getElementById(id);
+let opening = false;
+let leaving = false;
+
+function show(message, { problem = false, signedIn = false, busy = false } = {}) {
+  element("status").textContent = message;
+  element("status").className = problem ? "problem" : "";
+  element("signin").hidden = busy || signedIn;
+  element("signout").hidden = busy || !signedIn;
+  element("hint").hidden = busy || signedIn;
+}
+
+async function fetchPart(token, number) {
+  const response = await fetch("/.netlify/functions/tree?part=" + number, { headers: { Authorization: "Bearer " + token } });
+  if (!response.ok) {
+    const answer = await response.json().catch(() => ({}));
+    throw new Error(answer.error || "The tree could not be loaded. Try again in a minute.");
+  }
+  return { text: await response.text(), total: Number(response.headers.get("x-parts")) };
+}
+
+async function openTree(user) {
+  if (opening) return;
+  opening = true;
+  show("Opening the tree…", { busy: true });
+  try {
+    const token = await user.jwt();
+    const first = await fetchPart(token, 0);
+    const rest = await Promise.all(Array.from({ length: first.total - 1 }, (_, index) => fetchPart(token, index + 1)));
+    const page = [first, ...rest].map((part) => part.text).join("");
+    document.open();
+    document.write(page);
+    document.close();
+  } catch (error) {
+    opening = false;
+    show(error.message, { problem: true, signedIn: true });
+  }
+}
+
+// The widget can report a sign-in again while it is signing out, so the stored session is removed here too and
+// the page starts afresh.
+async function leave() {
+  leaving = true;
+  show("Signing out…", { busy: true });
+  await Promise.resolve(identity.logout()).catch(() => {});
+  localStorage.removeItem("gotrue.user");
+  location.replace("/");
+}
+
+identity.on("init", (user) => {
+  if (new URLSearchParams(location.search).has("signout")) return leave();
+  return user ? openTree(user) : show("");
+});
+identity.on("login", (user) => { if (!leaving) { identity.close(); openTree(user); } });
+identity.on("logout", () => { if (!leaving) show("You are signed out."); });
+identity.on("error", (error) => { if (!opening) show(error?.message || "Sign-in did not work. Check the email address and password.", { problem: true }); });
+element("signin").addEventListener("click", () => identity.open("login"));
+element("signout").addEventListener("click", leave);
+identity.init();
+})();
+</script>
+</body>
+</html>

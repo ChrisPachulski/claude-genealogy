@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "example-family",
+    "name": "Example Family"
+  },
+  "people": [
+    {
+      "id": "person-alex",
+      "name": "Alex Example",
+      "confidence": "primary",
+      "citations": [
+        "source-alex-birth"
+      ],
+      "privacy": "public",
+      "birth": {
+        "date": "1900-01-01",
+        "place": "Exampleton",
+        "confidence": "primary",
+        "citations": [
+          "source-alex-birth"
+        ]
+      },
+      "death": {
+        "date": "1970-02-03",
+        "place": "Exampleton",
+        "confidence": "primary",
+        "citations": [
+          "source-alex-death"
+        ]
+      }
+    },
+    {
+      "id": "person-blair",
+      "name": "Blair Example",
+      "confidence": "primary",
+      "citations": [
+        "source-blair-birth"
+      ],
+      "privacy": "public",
+      "birth": {
+        "date": "1925-04-05",
+        "place": "Exampleton",
+        "confidence": "primary",
+        "citations": [
+          "source-blair-birth"
+        ]
+      },
+      "death": {
+        "date": "2000-06-07",
+        "place": "Exampleton",
+        "confidence": "primary",
+        "citations": [
+          "source-blair-death"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship-parent",
+      "from": "person-alex",
+      "to": "person-blair",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-blair-birth"
+      ]
+    },
+    {
+      "id": "relationship-unknown-parent",
+      "from": "person-alex",
+      "type": "child",
+      "unknown": true,
+      "wall_id": "wall-unknown-parent"
+    }
+  ],
+  "walls": [
+    {
+      "id": "wall-unknown-parent",
+      "title": "Unidentified parent",
+      "status": "GATED",
+      "summary": "The relevant synthetic register is not online."
+    }
+  ],
+  "stories": {
+    "person-alex": [
+      {
+        "id": "story-alex",
+        "title": "A synthetic life",
+        "text": "Alex appears only in fictional example records.",
+        "citations": [
+          "source-alex-profile"
+        ]
+      }
+    ]
+  },
+  "photos": {},
+  "sources": [
+    {
+      "id": "source-alex-birth",
+      "title": "Alex Example birth entry",
+      "citation": "Synthetic Register, Exampleton, entry 1 (1900).",
+      "layer": "original",
+      "supports_people": [
+        "person-alex"
+      ]
+    },
+    {
+      "id": "source-alex-death",
+      "title": "Alex Example death certificate",
+      "citation": "Exampleton Synthetic Death Register, certificate 70 (1970).",
+      "layer": "authoritative",
+      "supports_people": [
+        "person-alex"
+      ]
+    },
+    {
+      "id": "source-blair-birth",
+      "title": "Blair Example birth entry",
+      "citation": "Synthetic Register, Exampleton, entry 25 (1925), naming parent Alex Example.",
+      "layer": "original",
+      "supports_relationships": [
+        "relationship-parent"
+      ],
+      "supports_people": [
+        "person-blair"
+      ]
+    },
+    {
+      "id": "source-blair-death",
+      "title": "Blair Example death certificate",
+      "citation": "Exampleton Synthetic Death Register, certificate 2000-6 (2000).",
+      "layer": "authoritative",
+      "supports_people": [
+        "person-blair"
+      ]
+    },
+    {
+      "id": "source-alex-profile",
+      "title": "Alex Example archive profile",
+      "citation": "Exampleton Synthetic Archive, fictional person profile note (2026).",
+      "layer": "derivative",
+      "supports_people": [
+        "person-alex"
+      ]
+    }
+  ]
+}

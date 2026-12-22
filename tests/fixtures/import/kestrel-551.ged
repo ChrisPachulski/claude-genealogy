@@ -1,0 +1,142 @@
+0 HEAD
+1 SOUR FICTREE
+2 VERS 9.1
+2 NAME Fictional Tree Maker
+1 DATE 4 MAR 2024
+1 SUBM @U1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Every person in this file is invented.
+0 @U1@ SUBM
+1 NAME Invented Submitter
+1 PHON 202-555-0143
+0 @I1@ INDI
+1 NAME Rose /Kestrel/
+2 GIVN Rose
+2 SURN Kestrel
+1 SEX F
+1 BIRT
+2 DATE 4 JUN 1988
+2 PLAC Exampleton, , Testshire, 
+1 FAMC @F1@
+1 EMAIL rose@@example.invalid
+0 @I2@ INDI
+1 NAME Zoë /Marrow/
+2 TYPE birth
+2 NICK Zo
+1 NAME Zoë /Kestrel/
+2 TYPE married
+1 _AKA Zoe Marrow-Kestrel
+1 SEX F
+1 BIRT
+2 DATE ABT 1950
+1 FAMS @F1@
+1 FAMC @F3@
+2 PEDI adopted
+1 FAMC @F2@
+2 PEDI birth
+0 @I3@ INDI
+1 NAME Tom /Kestrel/ Jr
+1 SEX M
+1 BIRT
+2 DATE BET 1947 AND 1949
+1 DEAT Y
+2 CAUS fever
+1 BURI
+2 DATE 9 JAN 2001
+2 PLAC Exampleton
+1 OCCU Ferryman
+2 DATE FROM 1970 TO 1990
+1 FAMS @F1@
+1 FAMC @F4@
+1 _APID 1,9999::12
+0 @I4@ INDI
+1 NAME Hester /Marrow/
+1 SEX F
+1 BIRT
+2 DATE 30 JAN 1899/00
+2 SOUR @S1@
+3 PAGE leaf 12
+3 QUAY 3
+3 DATA
+4 DATE 2 FEB 1900
+4 TEXT Hester, daughter of a miller
+1 BIRT
+2 DATE 1901
+1 DEAT
+2 DATE 12 MAY 1972
+2 PLAC Testford
+2 SOUR @S1@
+3 PAGE leaf 90
+1 RESI
+2 ADDR 9 Invented Lane
+3 CITY Testford
+2 DATE 1939
+1 NOTE @N1@
+1 FAMS @F2@
+0 @I5@ INDI
+1 NAME Ada /Lark/
+1 SEX F
+1 BIRT
+2 DATE @#DJULIAN@ 5 MAR 1868
+1 DEAT
+1 FAMS @F3@
+1 OBJE
+2 FILE photos/ada.jpg
+2 TITL Ada by the mill
+0 @I6@ INDI
+1 NAME Orla /Finch/
+1 BIRT
+2 DATE (the winter of the great snow)
+1 FAMS @F4@
+1 FAMS @F5@
+0 @I7@ INDI
+1 NAME Tom /Kestrel/
+1 DEAT
+2 DATE 1990
+1 FAMS @F4@
+0 @I8@ INDI
+1 NAME Piet /Heron/
+1 DEAT
+2 DATE Living
+1 FAMS @F5@
+1 ASSO @I7@
+2 RELA friend
+0 @F1@ FAM
+1 HUSB @I3@
+1 WIFE @I2@
+1 CHIL @I1@
+1 MARR
+2 DATE 1 APR 1980
+2 PLAC Exampleton
+1 DIV Y
+0 @F2@ FAM
+1 WIFE @I4@
+1 CHIL @I2@
+0 @F3@ FAM
+1 WIFE @I5@
+1 CHIL @I2@
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I6@
+1 CHIL @I3@
+2 _FREL Natural
+2 _MREL Step
+0 @F5@ FAM
+1 HUSB @I8@
+1 WIFE @I6@
+1 HUSB @I99@
+0 @S1@ SOUR
+1 TITL Register of the Invented Mill
+1 AUTH Parish of Exampleton
+1 REPO @R1@
+2 CALN EX 4
+0 @R1@ REPO
+1 NAME Testshire Archive (fictional)
+0 @N1@ NOTE Hester kept the mill books.
+1 CONC  She wrote a neat
+1 CONC  hand.
+1 CONT Her books are lost.
+0 TRLR

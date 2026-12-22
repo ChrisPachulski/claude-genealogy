@@ -1,0 +1,27 @@
+{
+  "gate": "research_registry",
+  "prior_searches": [
+    {
+      "search": {
+        "site": "Fictional County Register",
+        "collection": "Example Birth Index",
+        "query": "Rowan Example",
+        "place": "North Exampleton",
+        "years": "1900-1910"
+      },
+      "status": "ONLINE-EXHAUSTED",
+      "result": "No matching record in the bounded online collection.",
+      "accessed": "2026-07-18"
+    }
+  ],
+  "proposed_search": {
+    "collection": "Example Birth Index",
+    "place": "North Exampleton",
+    "query": "  ROWAN   EXAMPLE ",
+    "site": "Fictional County Register",
+    "years": "1900-1910"
+  },
+  "expected_codes": [
+    "REJECT_REGRIND"
+  ]
+}

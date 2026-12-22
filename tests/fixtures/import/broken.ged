@@ -1,0 +1,42 @@
+0 HEAD
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+
+0 @I1@ INDI
+1 NAME Ned /Loop/
+1 BIRT
+2 DATE 1900
+1 DEAT
+2 DATE 1890
+1 NOTE Ned wrote to his sister
+and the letter broke across lines.
+1881 was the year he gave.
+1 FAMS @F1@
+1 FAMC @F2@
+0 @I2@ INDI
+1 NAME Amy /Loop/
+1 BIRT
+4 DATE 1905
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I3@ INDI
+1 NAME Old /Timer/
+1 BIRT
+2 DATE 1800
+1 DEAT
+2 DATE 1950
+0 @I4@ INDI
+1 NAME
+1 FAMC @F404@
+0 @I2@ INDI
+1 NAME Second /Amy/
+0 @F1@ FAM
+1 HUSB @I1@
+1 CHIL @I2@
+0 @F2@ FAM
+1 WIFE @I2@
+1 CHIL @I1@
+0 @F3@ FAM
+1 HUSB @I3@
+1 CHIL @I3@

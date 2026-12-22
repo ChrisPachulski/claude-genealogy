@@ -1,0 +1,34 @@
+# Generated public snapshot: wholly tool-owned and disposable.
+/publish/
+
+# Settings for the optional page that only invited people can open.
+/private-share/
+
+# Private working evidence, plans, and machine notes.
+/research/
+/.planning/
+/MACHINE.md
+/img/
+/data/*
+!/data/tree.example.json
+!/data/tree.schema.json
+
+# Credentials and local environment state must never enter the project.
+/.env
+/.env.*
+*.pem
+*.key
+
+# Browser, cookie, and session state is never portable research data.
+*browser-state*
+*browser-profile*
+*cookie*
+*session-state*
+*storage-state*
+*localStorage*
+*sessionStorage*
+
+# Python and editor noise.
+__pycache__/
+*.py[cod]
+.DS_Store

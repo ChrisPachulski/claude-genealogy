@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "missing-reference",
+    "name": "Missing Reference"
+  },
+  "people": [
+    {
+      "id": "person-one",
+      "name": "Person One"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship-one",
+      "from": "person-one",
+      "to": "person-missing",
+      "type": "parent",
+      "confidence": "secondary",
+      "citations": [
+        "source-missing"
+      ]
+    }
+  ],
+  "walls": [],
+  "stories": {},
+  "photos": {},
+  "sources": []
+}

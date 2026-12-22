@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "duplicate-id",
+    "name": "Duplicate ID"
+  },
+  "people": [
+    {
+      "id": "person-repeated",
+      "name": "Person One"
+    },
+    {
+      "id": "person-repeated",
+      "name": "Person Two"
+    }
+  ],
+  "relationships": [],
+  "walls": [],
+  "stories": {},
+  "photos": {},
+  "sources": []
+}

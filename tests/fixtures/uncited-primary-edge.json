@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "uncited-edge",
+    "name": "Uncited Edge"
+  },
+  "people": [
+    {
+      "id": "person-one",
+      "name": "Person One"
+    },
+    {
+      "id": "person-two",
+      "name": "Person Two"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship-one",
+      "from": "person-one",
+      "to": "person-two",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": []
+    }
+  ],
+  "walls": [],
+  "stories": {},
+  "photos": {},
+  "sources": []
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "example-family",
+    "name": "Example Family"
+  },
+  "people": [
+    {
+      "id": "person-alex",
+      "name": "Alex Example",
+      "confidence": "primary",
+      "citations": [
+        "source-birth-register"
+      ],
+      "privacy": "public",
+      "birth": {
+        "date": "1900-01-01",
+        "place": "Exampleton",
+        "confidence": "primary",
+        "citations": [
+          "source-birth-register"
+        ]
+      },
+      "death": {
+        "date": "1970-02-03",
+        "place": "Exampleton",
+        "confidence": "primary",
+        "citations": [
+          "source-birth-register"
+        ]
+      }
+    },
+    {
+      "id": "person-blair",
+      "name": "Blair Example",
+      "confidence": "primary",
+      "citations": [
+        "source-birth-register"
+      ],
+      "privacy": "public",
+      "birth": {
+        "date": "1925-04-05",
+        "place": "Exampleton",
+        "confidence": "primary",
+        "citations": [
+          "source-birth-register"
+        ]
+      },
+      "death": {
+        "date": "2000-06-07",
+        "place": "Exampleton",
+        "confidence": "primary",
+        "citations": [
+          "source-birth-register"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship-parent",
+      "from": "person-alex",
+      "to": "person-blair",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-birth-register"
+      ]
+    },
+    {
+      "id": "relationship-unknown-parent",
+      "from": "person-alex",
+      "type": "child",
+      "unknown": true,
+      "wall_id": "wall-unknown-parent"
+    }
+  ],
+  "walls": [
+    {
+      "id": "wall-unknown-parent",
+      "title": "Unidentified parent",
+      "status": "GATED",
+      "summary": "The relevant synthetic register is not online."
+    }
+  ],
+  "stories": {
+    "person-alex": [
+      {
+        "id": "story-alex",
+        "title": "A synthetic life",
+        "text": "Alex appears only in fictional example records.",
+        "citations": [
+          "source-birth-register"
+        ]
+      }
+    ]
+  },
+  "photos": {
+    "person-alex": [
+      {
+        "id": "photo-alex",
+        "path": "img/alex-example.png",
+        "alt": "A synthetic portrait placeholder",
+        "citations": [
+          "source-birth-register"
+        ],
+        "publication_rights": {
+          "status": "permission",
+          "basis": "The synthetic fixture explicitly permits public reuse.",
+          "citations": [
+            "source-birth-register"
+          ]
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "source-birth-register",
+      "title": "Example birth register",
+      "citation": "Synthetic Register, Exampleton, entry 1 (1900).",
+      "layer": "original",
+      "supports_relationships": [
+        "relationship-parent"
+      ],
+      "supports_photo_rights": [
+        "photo-alex"
+      ],
+      "supports_people": [
+        "person-alex",
+        "person-blair"
+      ]
+    }
+  ]
+}

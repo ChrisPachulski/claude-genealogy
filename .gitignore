@@ -1,0 +1,18 @@
+# Python verification artifacts
+__pycache__/
+*.py[cod]
+
+# macOS Finder state
+.DS_Store
+
+# Local planning notes
+plans/
+# >>> starforge managed (ephemeral runtime dirs) >>>
+.claude/worktrees/
+# <<< starforge managed <<<
+
+# Local tooling may wire hooks here; never ship them
+.claude/settings.local.json
+
+# Loop runtime state and goal ledgers — never tracked
+.starforge/

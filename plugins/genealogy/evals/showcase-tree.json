@@ -1,0 +1,771 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "marrow-family-showcase",
+    "name": "The Marrow Family of Lindenfold",
+    "description": "A synthetic showcase archive. Every person, place, record and repository in it is fictional, invented to demonstrate the viewer; none of it describes real people."
+  },
+  "people": [
+    {
+      "id": "person-tobias-marrow-1838",
+      "name": "Tobias Marrow",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-marriages",
+        "source-household-enumeration-1881"
+      ],
+      "privacy": "public",
+      "summary": "Farm labourer at Lindenfold; head of the household in the 1881 enumeration.",
+      "birth": {
+        "date": "1838",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-household-enumeration-1881"
+        ]
+      },
+      "death": {
+        "date": "1904-03-11",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-burials"
+        ]
+      },
+      "notes": "Birth year is calculated from his stated age of 43 in 1881, so only the year is recorded."
+    },
+    {
+      "id": "person-hester-marrow",
+      "name": "Hester Marrow",
+      "aliases": [
+        "Hester Quill"
+      ],
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-marriages",
+        "source-household-enumeration-1881"
+      ],
+      "privacy": "public",
+      "summary": "Born Hester Quill at Saltlow; married Tobias Marrow at Lindenfold in 1863.",
+      "birth": {
+        "date": "1842",
+        "place": "Saltlow, Vale of Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-household-enumeration-1881"
+        ]
+      },
+      "death": {
+        "date": "1919-01-27",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-burials"
+        ]
+      },
+      "notes": "Her maiden name comes from the 1863 marriage entry. Her parents sit behind a research wall."
+    },
+    {
+      "id": "person-elias-fenwick",
+      "name": "Elias Fenwick",
+      "confidence": "primary",
+      "citations": [
+        "source-household-enumeration-1881",
+        "source-lindenfold-marriages"
+      ],
+      "privacy": "public",
+      "summary": "Chapel-keeper and wheelwright at Brackenwick; named as the bride's father at his daughter Clara's marriage.",
+      "birth": {
+        "date": "1840",
+        "place": "Brackenwick, Vale of Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-household-enumeration-1881"
+        ]
+      },
+      "death": {
+        "date": "1897-10-08",
+        "place": "Brackenwick, Vale of Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-harrowmere-death-index"
+        ]
+      }
+    },
+    {
+      "id": "person-ada-fenwick",
+      "name": "Ada Fenwick",
+      "confidence": "secondary",
+      "citations": [
+        "source-household-enumeration-1881"
+      ],
+      "privacy": "public",
+      "summary": "Wife of Elias Fenwick, known so far only from the 1881 enumeration and a death index entry.",
+      "birth": {
+        "date": "1845",
+        "place": "Brackenwick, Vale of Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-household-enumeration-1881"
+        ]
+      },
+      "death": {
+        "date": "1910-05-19",
+        "place": "Brackenwick, Vale of Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-harrowmere-death-index"
+        ]
+      }
+    },
+    {
+      "id": "person-josiah-marrow",
+      "name": "Josiah Marrow",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms",
+        "source-lindenfold-marriages",
+        "source-household-enumeration-1881"
+      ],
+      "privacy": "public",
+      "summary": "Carrier on the Brackenwick road for forty years.",
+      "birth": {
+        "date": "1866-09-14",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-baptisms"
+        ]
+      },
+      "death": {
+        "date": "1931-12-02",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-burials",
+          "source-harrowmere-gazette-notices"
+        ]
+      }
+    },
+    {
+      "id": "person-clara-marrow",
+      "name": "Clara Marrow",
+      "aliases": [
+        "Clara Fenwick"
+      ],
+      "confidence": "primary",
+      "citations": [
+        "source-brackenwick-chapel-baptisms",
+        "source-lindenfold-marriages"
+      ],
+      "privacy": "public",
+      "summary": "Born Clara Fenwick at Brackenwick; married Josiah Marrow in 1890 and kept the family letters.",
+      "birth": {
+        "date": "1869-02-20",
+        "place": "Brackenwick, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-brackenwick-chapel-baptisms"
+        ]
+      },
+      "death": {
+        "date": "1944-07-15",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-burials",
+          "source-harrowmere-gazette-notices"
+        ]
+      }
+    },
+    {
+      "id": "person-edith-marrow",
+      "name": "Edith Marrow",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms",
+        "source-household-enumeration-1881"
+      ],
+      "privacy": "public",
+      "summary": "Josiah's younger sister; a dressmaker who never married.",
+      "birth": {
+        "date": "1871",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-household-enumeration-1881"
+        ]
+      },
+      "death": {
+        "date": "1952-03-03",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-burials"
+        ]
+      },
+      "notes": "No baptism has been found for Edith; her birth year comes from her age in the 1881 enumeration."
+    },
+    {
+      "id": "person-samuel-marrow-of-wrenhollow-baptised-1868-possible-son-of-tobias",
+      "name": "Samuel Marrow",
+      "confidence": "hypothesis",
+      "citations": [
+        "source-wrenhollow-baptism-transcription",
+        "source-harrowmere-gazette-notices"
+      ],
+      "privacy": "public",
+      "summary": "A Samuel Marrow of Wrenhollow who may be an elder son of Tobias.",
+      "birth": {
+        "date": "1868",
+        "place": "Wrenhollow, Vale of Harrowmere",
+        "confidence": "hypothesis",
+        "citations": [
+          "source-wrenhollow-baptism-transcription"
+        ]
+      },
+      "death": {
+        "date": "1920-08-21",
+        "place": "Wrenhollow, Vale of Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-harrowmere-gazette-notices",
+          "source-harrowmere-death-index"
+        ]
+      },
+      "notes": "Only a volunteer transcription names his father as Tobias Marrow, labourer. He is absent from the 1881 Lindenfold household, so the link stays a hypothesis."
+    },
+    {
+      "id": "person-tobias-marrow-1892",
+      "name": "Tobias Marrow",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ],
+      "privacy": "public",
+      "summary": "Eldest son of Josiah and Clara, named for his grandfather.",
+      "birth": {
+        "date": "1892-04-30",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-baptisms"
+        ]
+      },
+      "death": {
+        "date": "1963-11-02",
+        "place": "Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-harrowmere-death-index",
+          "source-harrowmere-gazette-notices"
+        ]
+      }
+    },
+    {
+      "id": "person-agnes-marrow",
+      "name": "Agnes Marrow",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ],
+      "privacy": "public",
+      "summary": "Schoolteacher at Brackenwick; the one who sorted her mother's letters into bundles.",
+      "birth": {
+        "date": "1895-01-09",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-baptisms"
+        ]
+      },
+      "death": {
+        "date": "1961-06-18",
+        "place": "Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-harrowmere-death-index"
+        ]
+      }
+    },
+    {
+      "id": "person-walter-marrow",
+      "name": "Walter Marrow",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ],
+      "privacy": "public",
+      "summary": "Youngest son of Josiah and Clara; died of influenza at twenty-one.",
+      "birth": {
+        "date": "1897-08-22",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-baptisms"
+        ]
+      },
+      "death": {
+        "date": "1918-11-04",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-burials",
+          "source-clara-marrow-letters"
+        ]
+      }
+    },
+    {
+      "id": "person-rose-marrow",
+      "name": "Rose Marrow",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ],
+      "privacy": "public",
+      "summary": "Daughter of Edith Marrow, raised in her grandmother Hester's household.",
+      "birth": {
+        "date": "1899-05-12",
+        "place": "Lindenfold, Vale of Harrowmere",
+        "confidence": "primary",
+        "citations": [
+          "source-lindenfold-baptisms"
+        ]
+      },
+      "death": {
+        "date": "1977-02-14",
+        "place": "Harrowmere",
+        "confidence": "secondary",
+        "citations": [
+          "source-harrowmere-death-index"
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "relationship-tobias-hester-marriage",
+      "from": "person-tobias-marrow-1838",
+      "to": "person-hester-marrow",
+      "type": "spouse",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-marriages"
+      ]
+    },
+    {
+      "id": "relationship-tobias-josiah",
+      "from": "person-tobias-marrow-1838",
+      "to": "person-josiah-marrow",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms",
+        "source-household-enumeration-1881"
+      ]
+    },
+    {
+      "id": "relationship-hester-josiah",
+      "from": "person-hester-marrow",
+      "to": "person-josiah-marrow",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms",
+        "source-household-enumeration-1881"
+      ]
+    },
+    {
+      "id": "relationship-tobias-edith",
+      "from": "person-tobias-marrow-1838",
+      "to": "person-edith-marrow",
+      "type": "parent",
+      "confidence": "secondary",
+      "citations": [
+        "source-household-enumeration-1881"
+      ]
+    },
+    {
+      "id": "relationship-hester-edith",
+      "from": "person-hester-marrow",
+      "to": "person-edith-marrow",
+      "type": "parent",
+      "confidence": "secondary",
+      "citations": [
+        "source-household-enumeration-1881"
+      ]
+    },
+    {
+      "id": "relationship-tobias-samuel",
+      "from": "person-tobias-marrow-1838",
+      "to": "person-samuel-marrow-of-wrenhollow-baptised-1868-possible-son-of-tobias",
+      "type": "parent",
+      "confidence": "hypothesis",
+      "citations": [
+        "source-wrenhollow-baptism-transcription"
+      ]
+    },
+    {
+      "id": "relationship-elias-ada-marriage",
+      "from": "person-elias-fenwick",
+      "to": "person-ada-fenwick",
+      "type": "spouse",
+      "confidence": "secondary",
+      "citations": [
+        "source-household-enumeration-1881"
+      ]
+    },
+    {
+      "id": "relationship-elias-clara",
+      "from": "person-elias-fenwick",
+      "to": "person-clara-marrow",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-brackenwick-chapel-baptisms",
+        "source-lindenfold-marriages"
+      ]
+    },
+    {
+      "id": "relationship-ada-clara",
+      "from": "person-ada-fenwick",
+      "to": "person-clara-marrow",
+      "type": "parent",
+      "confidence": "secondary",
+      "citations": [
+        "source-brackenwick-chapel-baptisms",
+        "source-household-enumeration-1881"
+      ]
+    },
+    {
+      "id": "relationship-josiah-clara-marriage",
+      "from": "person-josiah-marrow",
+      "to": "person-clara-marrow",
+      "type": "spouse",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-marriages"
+      ]
+    },
+    {
+      "id": "relationship-josiah-tobias",
+      "from": "person-josiah-marrow",
+      "to": "person-tobias-marrow-1892",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ]
+    },
+    {
+      "id": "relationship-clara-tobias",
+      "from": "person-clara-marrow",
+      "to": "person-tobias-marrow-1892",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ]
+    },
+    {
+      "id": "relationship-josiah-agnes",
+      "from": "person-josiah-marrow",
+      "to": "person-agnes-marrow",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ]
+    },
+    {
+      "id": "relationship-clara-agnes",
+      "from": "person-clara-marrow",
+      "to": "person-agnes-marrow",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ]
+    },
+    {
+      "id": "relationship-josiah-walter",
+      "from": "person-josiah-marrow",
+      "to": "person-walter-marrow",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ]
+    },
+    {
+      "id": "relationship-clara-walter",
+      "from": "person-clara-marrow",
+      "to": "person-walter-marrow",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms",
+        "source-clara-marrow-letters"
+      ]
+    },
+    {
+      "id": "relationship-edith-rose",
+      "from": "person-edith-marrow",
+      "to": "person-rose-marrow",
+      "type": "parent",
+      "confidence": "primary",
+      "citations": [
+        "source-lindenfold-baptisms"
+      ]
+    },
+    {
+      "id": "relationship-rose-unknown-father",
+      "from": "person-rose-marrow",
+      "type": "child",
+      "unknown": true,
+      "wall_id": "wall-rose-father"
+    },
+    {
+      "id": "relationship-hester-unknown-parents",
+      "from": "person-hester-marrow",
+      "type": "child",
+      "unknown": true,
+      "wall_id": "wall-hester-quill-parents"
+    }
+  ],
+  "walls": [
+    {
+      "id": "wall-rose-father",
+      "title": "Father of Rose Marrow",
+      "status": "OFFLINE-ONLY",
+      "summary": "Rose's baptism entry leaves the father's name blank. The parish settlement papers that might name him survive only on paper at the fictional Harrowmere Record Office and have not been imaged."
+    },
+    {
+      "id": "wall-hester-quill-parents",
+      "title": "Parents of Hester Quill",
+      "status": "SUBSCRIPTION-REQUIRED",
+      "summary": "The only index to Saltlow baptisms is in a subscription collection (fictional) that this project has not searched. Nothing has been ruled out; the search simply has not been run."
+    }
+  ],
+  "stories": {
+    "person-hester-marrow": [
+      {
+        "id": "story-hester-household",
+        "title": "The household on Mill Row",
+        "date": "1881",
+        "text": "In the 1881 enumeration Hester heads the list of women in a crowded Lindenfold cottage: her husband Tobias, their son Josiah, a daughter Edith, and two lodgers who worked the same farm. Eighteen years later her granddaughter Rose was baptised from the same address.",
+        "citations": [
+          "source-household-enumeration-1881",
+          "source-lindenfold-baptisms"
+        ]
+      }
+    ],
+    "person-josiah-marrow": [
+      {
+        "id": "story-josiah-carrier",
+        "title": "Carrier on the Brackenwick road",
+        "date": "1890-1931",
+        "text": "Josiah gives his trade as carrier on his marriage entry and on every child's baptism. The Gazette notice of his death says he drove the Brackenwick road twice a week for forty years and knew every gate on it.",
+        "citations": [
+          "source-lindenfold-marriages",
+          "source-lindenfold-baptisms",
+          "source-harrowmere-gazette-notices"
+        ]
+      }
+    ],
+    "person-clara-marrow": [
+      {
+        "id": "story-clara-letters",
+        "title": "Letters to Brackenwick",
+        "date": "1890-1920",
+        "text": "Clara wrote home to her mother Ada almost every week after her marriage. Forty-one of the letters survive, mostly about the children, the price of coal, and who had been seen at chapel.",
+        "citations": [
+          "source-clara-marrow-letters"
+        ]
+      }
+    ],
+    "person-walter-marrow": [
+      {
+        "id": "story-walter-last-letter",
+        "title": "The last letter",
+        "date": "1918-11",
+        "text": "Walter's final letter, written to his sister Agnes in the week before he died, asks her to keep his books for him. Clara added a line at the foot of the page after his burial.",
+        "citations": [
+          "source-clara-marrow-letters",
+          "source-lindenfold-burials"
+        ]
+      }
+    ],
+    "person-rose-marrow": [
+      {
+        "id": "story-rose-blank-line",
+        "title": "A blank line in the register",
+        "date": "1899-05-12",
+        "text": "The space for Rose's father in the baptism register was left empty, and the curate wrote \"base-born\" in the margin. She grew up in her grandmother Hester's household and kept the Marrow name all her life.",
+        "citations": [
+          "source-lindenfold-baptisms"
+        ]
+      }
+    ]
+  },
+  "photos": {},
+  "sources": [
+    {
+      "id": "source-lindenfold-baptisms",
+      "title": "Lindenfold parish register of baptisms, 1860-1900 (fictional)",
+      "citation": "Fictional example record. Lindenfold Parish Register of Baptisms, volume 2, folios 40-118.",
+      "layer": "original",
+      "repository": "Harrowmere Record Office (fictional)",
+      "supports_relationships": [
+        "relationship-tobias-josiah",
+        "relationship-hester-josiah",
+        "relationship-josiah-tobias",
+        "relationship-clara-tobias",
+        "relationship-josiah-agnes",
+        "relationship-clara-agnes",
+        "relationship-josiah-walter",
+        "relationship-clara-walter",
+        "relationship-edith-rose"
+      ],
+      "supports_people": [
+        "person-tobias-marrow-1838",
+        "person-hester-marrow",
+        "person-josiah-marrow",
+        "person-clara-marrow",
+        "person-edith-marrow",
+        "person-tobias-marrow-1892",
+        "person-agnes-marrow",
+        "person-walter-marrow",
+        "person-rose-marrow"
+      ]
+    },
+    {
+      "id": "source-brackenwick-chapel-baptisms",
+      "title": "Brackenwick chapel baptisms, 1865-1875 (fictional)",
+      "citation": "Fictional example record. Brackenwick Chapel Register of Baptisms, page 7.",
+      "layer": "original",
+      "repository": "Harrowmere Record Office (fictional)",
+      "supports_relationships": [
+        "relationship-elias-clara"
+      ],
+      "supports_people": [
+        "person-elias-fenwick",
+        "person-clara-marrow"
+      ]
+    },
+    {
+      "id": "source-lindenfold-marriages",
+      "title": "Lindenfold parish register of marriages, 1850-1900 (fictional)",
+      "citation": "Fictional example record. Lindenfold Parish Register of Marriages, entries for 1863 and 1890.",
+      "layer": "original",
+      "repository": "Harrowmere Record Office (fictional)",
+      "supports_relationships": [
+        "relationship-tobias-hester-marriage",
+        "relationship-elias-clara",
+        "relationship-josiah-clara-marriage"
+      ],
+      "supports_people": [
+        "person-tobias-marrow-1838",
+        "person-hester-marrow",
+        "person-elias-fenwick",
+        "person-josiah-marrow",
+        "person-clara-marrow"
+      ]
+    },
+    {
+      "id": "source-lindenfold-burials",
+      "title": "Lindenfold parish register of burials, 1880-1960 (fictional)",
+      "citation": "Fictional example record. Lindenfold Parish Register of Burials, volume 3.",
+      "layer": "original",
+      "repository": "Harrowmere Record Office (fictional)",
+      "supports_people": [
+        "person-tobias-marrow-1838",
+        "person-hester-marrow",
+        "person-josiah-marrow",
+        "person-clara-marrow",
+        "person-edith-marrow",
+        "person-walter-marrow"
+      ]
+    },
+    {
+      "id": "source-harrowmere-death-index",
+      "title": "Vale of Harrowmere death index (fictional)",
+      "citation": "Fictional example record. Vale of Harrowmere Civil Death Index, quarterly volumes 1890-1980.",
+      "layer": "index",
+      "repository": "Harrowmere Registry (fictional)",
+      "supports_people": [
+        "person-elias-fenwick",
+        "person-ada-fenwick",
+        "person-samuel-marrow-of-wrenhollow-baptised-1868-possible-son-of-tobias",
+        "person-tobias-marrow-1892",
+        "person-agnes-marrow",
+        "person-rose-marrow"
+      ]
+    },
+    {
+      "id": "source-household-enumeration-1881",
+      "title": "Household enumeration of 1881, Lindenfold and Brackenwick (fictional)",
+      "citation": "Fictional example record. Vale of Harrowmere Household Enumeration, 1881, Lindenfold schedule 14 and Brackenwick schedule 3.",
+      "layer": "original",
+      "repository": "Harrowmere Record Office (fictional)",
+      "supports_relationships": [
+        "relationship-tobias-josiah",
+        "relationship-hester-josiah",
+        "relationship-tobias-edith",
+        "relationship-hester-edith",
+        "relationship-elias-ada-marriage",
+        "relationship-ada-clara"
+      ],
+      "supports_people": [
+        "person-tobias-marrow-1838",
+        "person-hester-marrow",
+        "person-josiah-marrow",
+        "person-edith-marrow",
+        "person-elias-fenwick",
+        "person-ada-fenwick",
+        "person-clara-marrow"
+      ]
+    },
+    {
+      "id": "source-wrenhollow-baptism-transcription",
+      "title": "Wrenhollow baptisms, volunteer transcription (fictional)",
+      "citation": "Fictional example record. Wrenhollow Baptisms 1860-1870, typed volunteer transcription, unpaged.",
+      "layer": "derivative",
+      "repository": "Wrenhollow Local History Group (fictional)",
+      "supports_relationships": [
+        "relationship-tobias-samuel"
+      ],
+      "supports_people": [
+        "person-samuel-marrow-of-wrenhollow-baptised-1868-possible-son-of-tobias"
+      ]
+    },
+    {
+      "id": "source-harrowmere-gazette-notices",
+      "title": "The Harrowmere Gazette, death notices (fictional newspaper)",
+      "citation": "Fictional example record. The Harrowmere Gazette, death notices, 1920-1963.",
+      "layer": "other",
+      "repository": "Harrowmere Library (fictional)",
+      "supports_people": [
+        "person-josiah-marrow",
+        "person-clara-marrow",
+        "person-samuel-marrow-of-wrenhollow-baptised-1868-possible-son-of-tobias",
+        "person-tobias-marrow-1892"
+      ]
+    },
+    {
+      "id": "source-clara-marrow-letters",
+      "title": "Letters of Clara Marrow, 1890-1920 (fictional collection)",
+      "citation": "Fictional example record. Marrow family letters, bundles A to D, sorted by Agnes Marrow.",
+      "layer": "other",
+      "repository": "Privately held family papers (fictional)",
+      "supports_relationships": [
+        "relationship-clara-walter"
+      ],
+      "supports_people": [
+        "person-clara-marrow",
+        "person-walter-marrow",
+        "person-agnes-marrow"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "gate": "privacy_scan",
+  "tree": {
+    "schema_version": "1.0",
+    "project": {
+      "id": "fictional-living-person-incident",
+      "name": "Fictional Living Person Incident"
+    },
+    "people": [
+      {
+        "id": "person-maren-example",
+        "name": "Maren Example",
+        "summary": "Reach this fictional person at maren.living@example.invalid or +1 202-555-0199."
+      }
+    ],
+    "relationships": [],
+    "walls": [],
+    "stories": {},
+    "photos": {},
+    "sources": []
+  },
+  "expected_codes": [
+    "PERSON_NOT_PUBLISHABLE",
+    "PERSON_PRIVACY_DEFAULT_LIVING",
+    "PRIVACY_EMAIL",
+    "PRIVACY_PHONE"
+  ]
+}

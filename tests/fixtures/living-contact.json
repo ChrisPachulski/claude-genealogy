@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "living-contact-example",
+    "name": "Living Contact Example"
+  },
+  "people": [
+    {
+      "id": "person-living",
+      "name": "Taylor Example",
+      "privacy": "living",
+      "summary": "Email taylor@example.test or call (415) 555-0137.",
+      "notes": "Lives at 123 Example Street. Bank account 123456789 is private."
+    }
+  ],
+  "relationships": [],
+  "walls": [],
+  "stories": {},
+  "photos": {
+    "person-living": [
+      {
+        "id": "photo-living",
+        "path": "https://images.example.test/taylor.jpg",
+        "alt": "A fictional living person",
+        "citations": []
+      }
+    ]
+  },
+  "sources": []
+}
