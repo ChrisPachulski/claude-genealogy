@@ -374,7 +374,8 @@ class TemplateTests(unittest.TestCase):
         steps = (TEMPLATE / "STEPS.md").read_text(encoding="utf-8")
         order = [steps.index(words) for words in (
             "Make an account", "netlify login", "netlify sites:create", "Enable Identity", "choose **Invite only**",
-            "Claude puts it online", "invite your own email address first", "Then invite your family",
+            "Claude puts it online", "Powered by Netlify", "invite your own email address first", "open **Usage**",
+            "Then invite your family",
         )]
 
         self.assertEqual(order, sorted(order))

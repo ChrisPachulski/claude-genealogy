@@ -39,10 +39,14 @@ screens a project is called an app, and its settings are under Manage.
 ## Check it yourself first
 
 13. Open the address in a private browser window. You should see a sign-in card and no names. If you see any name,
-    stop, and tell Claude.
+    stop, and tell Claude. New free projects also show a small "Powered by Netlify" badge. It says nothing about
+    you, and it goes away when someone signs in. To turn it off, open **Project configuration**, **General**,
+    **Powered by Netlify badge**. Netlify locks that switch for free accounts made since October 30, 2026.
 14. In Identity, open **Users** and invite your own email address first. Open the email, choose a password, and check
     that you see the page.
-15. Then invite your family, one email address each. The email comes from Netlify, so tell them to expect it. It
+15. Look at how many people can use the page. In Identity, open **Usage**. Some older free accounts let only 5
+    invited people sign in each month. Netlify's newer plans have no such limit.
+16. Then invite your family, one email address each. The email comes from Netlify, so tell them to expect it. It
     can land in the spam folder.
 
 ## Later

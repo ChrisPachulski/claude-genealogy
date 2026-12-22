@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "genealogy",
   "displayName": "Genealogy",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Evidence-first genealogy research workflows with conservative privacy and publication boundaries.",
   "author": {
     "name": "ChrisPachulski",

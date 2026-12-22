@@ -1,7 +1,7 @@
 {
   "name": "claude-genealogy",
   "description": "Evidence-first genealogy research workflows with conservative privacy defaults.",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "owner": {
     "name": "ChrisPachulski"
   },
