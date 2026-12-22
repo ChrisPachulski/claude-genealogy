@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.5.0-111111?style=flat-square" alt="Version 0.5.0">
+  <img src="https://img.shields.io/badge/version-0.6.0-111111?style=flat-square" alt="Version 0.6.0">
   <img src="https://img.shields.io/badge/python-3.11%2B%20·%20stdlib%20only-111111?style=flat-square" alt="Python 3.11+, standard library only">
   <img src="https://img.shields.io/badge/hooks%20·%20agents%20·%20MCP-none-111111?style=flat-square" alt="No hooks, agents, or MCP servers">
   <img src="https://img.shields.io/badge/license-Apache--2.0-111111?style=flat-square" alt="Apache 2.0 license">
@@ -30,7 +30,7 @@ Claude Genealogy is a Claude Code marketplace for evidence-first family-history 
 `genealogy` plugin keeps conclusions tied to sources, treats relationships as claims that need their
 own support, and makes privacy a publication gate rather than an afterthought.
 
-Version `0.5.0` starts a project from a family tree file, a spreadsheet, or a short interview, and opens it
+Version `0.6.0` starts a project from a family tree file, a spreadsheet, or a short interview, and opens it
 as a family tree chart on a phone or a laptop. It shares a page two ways: with anyone, leaving out every
 person whose death no record proves, or only with people you invite. It provides a core genealogy skill,
 eight namespaced commands, a checker that finds parent links worth doubting in a tree you already have,
@@ -413,7 +413,7 @@ Inspect a clean local component inventory without loading user configuration:
 claude --bare --plugin-dir plugins/genealogy plugin details genealogy
 ```
 
-The expected `0.5.0` inventory is the core `genealogy` skill plus `audit`, `check`, `init`, `publish`, `pull`,
+The expected `0.6.0` inventory is the core `genealogy` skill plus `audit`, `check`, `init`, `publish`, `pull`,
 `render`, `research`, and `status`, with zero agents, hooks, or MCP servers. Browser, Node.js, and
 Playwright checks belong to development verification only.
 

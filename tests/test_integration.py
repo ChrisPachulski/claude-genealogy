@@ -444,11 +444,11 @@ class ReleaseIdentityTests(unittest.TestCase):
         readme = README.read_text(encoding="utf-8")
 
         self.assertEqual(manifest["name"], "genealogy")
-        self.assertEqual(manifest["version"], "0.5.0")
+        self.assertEqual(manifest["version"], "0.6.0")
         self.assertEqual(marketplace["version"], manifest["version"])
         self.assertEqual(marketplace["plugins"][0]["name"], manifest["name"])
-        self.assertIn("0.5.0", readme)
-        self.assertNotIn("0.5.0` scaffold", readme)
+        self.assertIn("0.6.0", readme)
+        self.assertNotIn("0.6.0` scaffold", readme)
 
     def test_readme_documents_release_runtime_and_verification_boundaries(self) -> None:
         readme = README.read_text(encoding="utf-8")
@@ -506,7 +506,7 @@ class ReleaseIdentityTests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         output = result.stdout.casefold()
-        self.assertIn("genealogy (genealogy) 0.5.0", output)
+        self.assertIn("genealogy (genealogy) 0.6.0", output)
         self.assertIn(
             "skills (9)  audit, check, genealogy, init, publish, pull, render, research, status",
             output,
