@@ -17,7 +17,7 @@ REFERENCES = SKILL / "references"
 RECIPES = REFERENCES / "recipes"
 HOOKS = PLUGIN / "hooks" / "examples"
 
-PHASES = ("init", "research", "pull", "audit", "render", "publish", "status")
+PHASES = ("init", "research", "pull", "check", "audit", "render", "publish", "status")
 REFERENCE_FILES = (
     "evidence-rules.md",
     "confidence-taxonomy.md",

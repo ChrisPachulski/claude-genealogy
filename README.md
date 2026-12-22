@@ -33,10 +33,10 @@ own support, and makes privacy a publication gate rather than an afterthought.
 Version `0.5.0` starts a project from a family tree file, a spreadsheet, or a short interview, and opens it
 as a family tree chart on a phone or a laptop. It shares a page two ways: with anyone, leaving out every
 person whose death no record proves, or only with people you invite. It provides a core genealogy skill,
-seven namespaced commands, source-specific research recipes, strict evidence and privacy checks that read
-story text in four languages, a list of names and contact details to confirm before publishing, and a
-fictional showcase archive to try the viewer on. It contains no private family data or credentials and
-has no enabled hooks.
+eight namespaced commands, a checker that finds parent links worth doubting in a tree you already have,
+source-specific research recipes, strict evidence and privacy checks that read story text in four
+languages, a list of names and contact details to confirm before publishing, and a fictional showcase
+archive to try the viewer on. It contains no private family data or credentials and has no enabled hooks.
 
 ![The family tree of a fictional sample family. Grandparents stand at the top, parents below them, and children at the bottom. One person is selected, and a card beside the tree shows their dates, their relatives, and how well each link is proved.](docs/viewer.png)
 
@@ -91,6 +91,12 @@ Three things may surprise you:
 - **Everyone is treated as living,** even people your file says have died. That keeps them private until you
   add a record of the death.
 - **Two people with the same name stay two people.** The summary lists them so that you can decide.
+
+### Look for wrong parents
+
+`/genealogy:check ~/Downloads/my-tree.ged` lists the parents most worth doubting in a tree file, says why, and names
+the record that would settle each one. You can run it before or after you start a project.
+[What it finds, and what it misses](#checking-a-tree-you-already-have).
 
 ### Look at your family
 
@@ -194,6 +200,49 @@ These are deterministic checks in Python, not instructions the model is asked to
 - **The snapshot is disposable** — a failed gate retires the previous generated output rather than
   leaving stale public files behind.
 
+## Checking a tree you already have
+
+`/genealogy:check` reads a GEDCOM file from any program and ranks the parent links most worth
+doubting. For each one it says why, names a better-fitting family if the tree holds one, counts the
+ancestors that hang on it, and names the record that would settle it. It never changes your file, and
+can write a corrected copy that keeps everything else byte for byte. The `.zip` from Ancestry works as it is.
+
+The check itself runs on your computer and sends nothing. Claude then reads the findings to explain
+them, so the names in those findings reach Claude as anything else in a session does. To keep a tree
+entirely to yourself, clone this repository and run the script in a terminal from its folder, naming a
+report outside it:
+
+```sh
+python3 plugins/genealogy/scripts/tree_check.py /path/to/tree.ged --html /path/to/report.html
+```
+
+Share of wrong parent links found in the first 5% of the list, on trees it was not built on:
+
+| Test | `/genealogy:check` | Best free tool tested |
+| --- | --- | --- |
+| Planted mistakes, nine trees, 6,731 links | 55% | 13% |
+| Planted mistakes made another way, six trees, 1,319 links | 58% | 25% |
+| Real mistakes, found where published trees disagree, five trees, 135 links | 51% | 20% |
+
+The free tools were gedcom-tools 1.4.1 and, in the first test, Gramps 6.0.8. Random order scores 5%.
+Neither tool ranks links itself, so links were ordered by how many of its warnings touched them, using
+whichever such order did best for it. Paid sites' own checkers were not tested.
+Several trees appear in more than one test, with different mistakes. Most of the real mistakes were
+judged by one reviewer without opening a source. The test trees lean towards European nobility. The
+checker's settings were fitted on five other trees: one of European royalty, one of US presidents, the
+Gramps example tree, and two invented parishes. Some royal people appear in both the fitting trees
+and the test trees, compiled separately in most cases.
+
+A real tree of 203,154 people takes about a minute on four processors. Windows uses one
+processor and takes longer. Very large trees merged from many
+sources give long lists, so work from the top.
+
+A flagged link is a reason to look for a record, not proof of a mistake. Among the real mistakes, the
+first 5% of the list held 91% of those whose dates are impossible and 31% of those whose dates fit. In
+the first test, planted mistakes were 52% of the links marked "Check first", 15% of "Doubtful", and 6%
+of "Worth a look". A mistake that fits the dates, places, and names around it can leave no trace, so an
+unflagged link is not thereby proved.
+
 ## What the workflow asks of you
 
 Research here is deliberately not fully automated. Across the eight source recipes, ten of the
@@ -226,6 +275,7 @@ sixteen access declarations are `interactive` — the search is one you run your
 | `/genealogy:init` | Start a project from a tree file, a spreadsheet, or what you remember. |
 | `/genealogy:research` | Investigate a person, place, relationship, or record question. |
 | `/genealogy:pull` | Bring source material into the evidence workflow with provenance intact. |
+| `/genealogy:check` | Find the parent links that are probably wrong in a GEDCOM file from any program. |
 | `/genealogy:audit` | Check identities, claims, citations, conflicts, and privacy risks. |
 | `/genealogy:render` | Prepare or inspect a family-tree viewer from validated public data. |
 | `/genealogy:publish` | Run evidence and privacy gates before preparing public output. |
@@ -302,8 +352,8 @@ Claude Code plugins are trusted components. Review this repository before instal
   deployment to the open web. The page for invited people goes out only through `share_privately.py`, which never
   writes it into the project and opens it only to a signed-in person while registration is set to Invite only.
   Contact details, identity numbers, credentials, and machine paths stop it.
-- GEDCOM import is supported, for versions 5.5.1 and 7.0. Everything it brings in stays an unproved lead. GEDCOM
-  export is not supported. Photos and records attached to a tree on a website do not come with the file.
+- GEDCOM import is supported, for versions 5.5.1 and 7.0. Everything it brings in stays an unproved lead. A project
+  cannot be exported to GEDCOM; `/genealogy:check` can only save a copy of the file you gave it with chosen links cut. Photos and records attached to a tree on a website do not come with the file.
 
 ## Generated publish directory
 
@@ -363,7 +413,7 @@ Inspect a clean local component inventory without loading user configuration:
 claude --bare --plugin-dir plugins/genealogy plugin details genealogy
 ```
 
-The expected `0.5.0` inventory is the core `genealogy` skill plus `audit`, `init`, `publish`, `pull`,
+The expected `0.5.0` inventory is the core `genealogy` skill plus `audit`, `check`, `init`, `publish`, `pull`,
 `render`, `research`, and `status`, with zero agents, hooks, or MCP servers. Browser, Node.js, and
 Playwright checks belong to development verification only.
 

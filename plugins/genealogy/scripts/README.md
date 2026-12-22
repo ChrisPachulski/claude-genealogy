@@ -171,3 +171,16 @@ no matching `PERSON_MISSING_STORIES`/`PERSON_MISSING_PHOTOS` issue behind it.
 `photo_coverage` are each computed as `round(x / n, 4) if n else 1.0`, so a tree with no people
 and no claims reports `1.0` on all three — and `coverage_issues` finds nothing to report, so the
 script exits `0` as well. Check `people` and `claims` before trusting a ratio.
+
+## `tree_check.py` and `gedcom.py`
+
+`tree_check.py` reads a GEDCOM file, not `data/tree.json`, and is not a gate. It exits `1` when it
+lists a doubtful link or could not finish, and `0` otherwise. `--json` prints one entry per
+parent link under `findings`, and any `Issue` under `issues`. Text and HTML output join both parents
+of one child into a single entry when the reasons are the same, so their counts can be lower.
+
+`p_wrong` orders links well but runs high at the top on trees the checker has not seen. Show people
+`verdict` instead.
+
+`gedcom.py` keeps every byte of the input. `Document.to_bytes()` returns the original file unless
+`cut_parent` was called, and then only the lines of that link differ. It has no command line.

@@ -453,7 +453,7 @@ class ReleaseIdentityTests(unittest.TestCase):
     def test_readme_documents_release_runtime_and_verification_boundaries(self) -> None:
         readme = README.read_text(encoding="utf-8")
         lowered = " ".join(readme.casefold().split())
-        for command in ("init", "research", "pull", "audit", "render", "publish", "status"):
+        for command in ("init", "research", "pull", "check", "audit", "render", "publish", "status"):
             self.assertIn(f"/genealogy:{command}", readme)
         for phrase in (
             "python 3.11+",
@@ -508,7 +508,7 @@ class ReleaseIdentityTests(unittest.TestCase):
         output = result.stdout.casefold()
         self.assertIn("genealogy (genealogy) 0.5.0", output)
         self.assertIn(
-            "skills (8)  audit, genealogy, init, publish, pull, render, research, status",
+            "skills (9)  audit, check, genealogy, init, publish, pull, render, research, status",
             output,
         )
         self.assertIn("agents (0)", output)
